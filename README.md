@@ -8,4 +8,4 @@
 
 | アイデア | 概要 | 状態 |
 | --- | --- | --- |
-| (まだありません) | | |
+| [wareki-converter](ideas/wareki-converter/) | 西暦の日付を和暦で表示する小さな CLI | 完成 |
