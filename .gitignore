@@ -1,0 +1,35 @@
+# 秘密情報
+.env
+.env.*
+!.env.example
+
+# OS / エディタ
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+
+# Claude Code のローカル設定
+.claude/settings.local.json
+
+# JavaScript / TypeScript
+node_modules/
+dist/
+.next/
+.vite/
+*.tsbuildinfo
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+
+# Rust
+target/
+
+# ログ・一時ファイル
+*.log
+tmp/
